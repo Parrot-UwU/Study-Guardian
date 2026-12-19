@@ -25,7 +25,7 @@ Python, psutil, requests, Tkinter, Windows services and permissions (`icacls`).
 No keys are stored in this repository. Your server address and key are saved only on the PC in `C:\ProgramData\StudyLock\config.json`.
 
 ## About
-Built by **Ansh**, founder of [Ansh Infotech](https://anshinfotech.odoo.com), a laptop and PC repair shop in Ghaziabad. I design the product, test it on real devices and make the decisions; AI coding tools help me write the code.
+Built by **Ansh**, a student from Ghaziabad who loves electronics, coding projects and content creation. I design the product, test it on real devices and make the decisions; AI coding tools help me write the code.
 
 <!-- CHECK: draft text, edit so it is true for you -->
 ## Why I built it
